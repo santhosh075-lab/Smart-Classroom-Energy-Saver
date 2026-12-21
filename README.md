@@ -80,10 +80,10 @@ See the README files inside each folder for suggested filenames and contents.
 ## Team – VICTORA
 
 - **Team Leader:** Rithanya M – AIML Department
-- **Santhosh S** – AIML Department
-- **Kamal Anand R** – ECE Department
-- **Rohith S R** – CSE Department
-- **Deepshika M A** – CSE Department
+- Santhosh S – AIML Department
+- Kamal Anand R – ECE Department
+- Rohith S R – CSE Department
+- Deepshika M A – CSE Department
 
 Institution: KPR Institute of Engineering and Technology (Autonomous)
 
