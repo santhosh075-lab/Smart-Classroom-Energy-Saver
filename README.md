@@ -1,91 +1,117 @@
-# Smart-Classroom-Energy-Saver
-Arduino-based smart classroom energy management system
 # Smart Classroom Energy Saver Using Arduino UNO
 
-## Project Overview
+<p align="center">
+  <strong>FUSION 2026 · 24-Hours Hardware Hackathon</strong><br/>
+  Theme 1 – Smart Campus and Buildings
+</p>
 
-The Smart Classroom Energy Saver is an automated energy management system designed to reduce unnecessary electricity consumption in classrooms.
+A hardware-based prototype that aims to reduce avoidable electricity consumption by automatically controlling classroom lights and fans according to human-presence detection.
 
-The system uses human presence detection to control classroom electrical appliances such as lights and fans. When human presence is detected, the system activates the connected appliances. When the classroom becomes unoccupied for a specified period, the appliances are automatically switched OFF.
+## Project at a glance
 
-## Problem Statement
+| Item | Details |
+|---|---|
+| Project | Smart Classroom Energy Saver Using Human Presence Detection |
+| Problem statement | SC01 – Lights and fans run in empty classrooms |
+| Hackathon | FUSION 2026 – 24-Hours Hardware Hackathon |
+| Event dates | 04–05 December 2026 |
+| Institution | KPR Institute of Engineering and Technology (Autonomous) |
+| Team | VICTORA |
+| Controller | Arduino UNO |
+| Prototype scope | Single classroom; non-zone-wise control |
 
-Lights and fans are often left running in empty classrooms, resulting in unnecessary electricity consumption and energy wastage.
+## Problem
 
-## Proposed Solution
+Classroom lights and fans may remain switched on after occupants leave. Manual switching can lead to unnecessary electricity use and avoidable operating costs.
 
-We propose an Arduino UNO-based automated system that detects human presence and controls electrical appliances accordingly.
+## Proposed solution
 
-## Objectives
+The prototype uses an Arduino UNO to process input from a human-presence sensing unit. A relay module is used to control connected demonstration loads. An LDR may be used to check ambient brightness so that lighting is not switched on unnecessarily when natural light is sufficient.
 
-- Reduce electricity wastage in classrooms.
-- Automate the control of lights and fans.
-- Detect human presence.
-- Improve energy efficiency.
-- Develop a cost-effective smart classroom solution.
+The current design is a **single-room, non-zone-wise prototype**. It is not presented as a fully installed building-control system.
 
-## Hardware Components
+## Working principle
+
+1. The presence sensor monitors the classroom area.
+2. The Arduino UNO reads the sensor signal.
+3. When presence is detected, the controller activates the connected demonstration loads through the relay module.
+4. When the area remains unoccupied for the configured delay, the controller switches the loads off.
+5. The LDR input can help determine whether additional lighting is needed.
+
+## Hardware mentioned in the project report
 
 - Arduino UNO
-- Human presence detection sensor
+- HLK-LD2410B mmWave human-presence sensor
+- Light Dependent Resistor (LDR)
 - Relay module
-- Temperature and humidity sensor (if included in the final prototype)
-- DC lights
-- DC fan
-- Power supply
-- Jumper wires
-- Connecting components
+- Demonstration LED light / DC load
+- Demonstration DC fan
+- Suitable power supply, jumper wires and prototyping accessories
 
-*Note: Update this list to match the components actually used in your final prototype.*
+**Important:** Verify this list against the final assembled prototype before claiming every item was used. Refer to the report's appendix to complete actual pin numbers, calibrated thresholds and final test observations.
 
-## Working Principle
+## Repository structure
 
-1. The presence detection sensor monitors the classroom.
-2. Sensor information is received by the Arduino UNO.
-3. The Arduino processes the sensor information.
-4. When presence is detected, the connected lights and fans are switched ON.
-5. When the classroom remains unoccupied for the configured delay, the appliances are switched OFF.
-6. This helps reduce unnecessary electricity consumption.
+```text
+Smart-Classroom-Energy-Saver/
+├── README.md
+├── docs/
+│   └── README.md
+├── images/
+│   └── README.md
+├── circuit-diagram/
+│   └── README.md
+├── components/
+│   └── README.md
+└── source-code/
+    └── README.md
+```
 
-## System Architecture
+## Project documentation and media
 
-Add your block diagram and circuit diagram in this section.
+- **Project report:** Add the final PDF in `docs/`.
+- **Hackathon certificate:** Add the original certificate image/PDF in `docs/certificate/`.
+- **Prototype photographs and project showcase:** Add original images in `images/`.
+- **Circuit and block diagrams:** Add the verified diagrams in `circuit-diagram/`.
+- **Firmware:** Add the final Arduino sketch (`.ino`) in `source-code/`.
 
-## Implementation
+See the README files inside each folder for suggested filenames and contents.
 
-The project is implemented using Arduino UNO and suitable sensors and switching components.
+## Team – VICTORA
 
-The program processes the sensor input and controls the connected appliances based on the detected presence.
+- **Team Leader:** Rithanya M – AIML Department
+- **Santhosh S** – AIML Department
+- **Kamal Anand R** – ECE Department
+- **Rohith S R** – CSE Department
+- **Deepshika M A** – CSE Department
 
-## Expected Benefits
+Institution: KPR Institute of Engineering and Technology (Autonomous)
 
-- Reduced energy wastage.
-- Automated appliance control.
-- Improved classroom energy management.
-- Simple and practical implementation.
+## Current status and validation
 
-## Future Improvements
+This repository documents the project concept and report. Before presenting measured performance, add:
+- Final circuit diagram and actual Arduino UNO pin mapping.
+- Final source code and sensor configuration.
+- Prototype photographs.
+- Test cases and observed results.
+- Measured energy-consumption comparison, if testing has been completed.
 
-- Wi-Fi-based monitoring.
-- Mobile application integration.
-- Energy consumption monitoring.
-- Independent zone-wise control.
-- Electricity savings analysis.
+No fixed energy-saving percentage is claimed. Actual savings must be established through measurement.
 
-## Project Category
+## Future scope
 
-Fusion Hackathon – Smart Campus and Building
+- Add energy-measurement hardware and usage logging.
+- Introduce optional wireless monitoring.
+- Extend the concept to multiple classrooms.
+- Explore zone-wise control in a future version.
+- Improve sensor calibration and enclosure safety.
 
-## Team
+## Event
 
-Team Name: Victora
-
-## Developed By
-
-Department: Computer Science and Engineering – Artificial Intelligence and Machine Learning
-
-Institution: KPR Institute of Engineering and Technology
+FUSION 2026 – 24-Hours Hardware Hackathon  
+04–05 December 2026  
+KPR Institute of Engineering and Technology (Autonomous)
 
 ## License
 
-This project is shared for educational and academic purposes.
+For educational and academic project documentation. Add a formal open-source license if you intend to permit reuse and redistribution.
